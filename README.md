@@ -1,7 +1,7 @@
 # The Clustered Orienteering Problem with Subgroups - COPS
 
 
-This repository contains Python source code implementing two approaches, COPS-TABU and ILP, to solve the Clustered Orienteering Problem with Subgroups (COPS). COPS is a novel orienteering problem published in [IEEE Robotics and Automation Letters]([url for article](https://ieeexplore.ieee.org/document/11206465)), focusing on optimizing routes in clustered environments considering subgroups.
+This repository contains Python source code implementing two approaches, COPS-TABU and ILP, to solve the Clustered Orienteering Problem with Subgroups (COPS). COPS is a novel orienteering problem published in [IEEE Robotics and Automation Letters](https://ieeexplore.ieee.org/document/11206465), focusing on optimizing routes in clustered environments considering subgroups.
 
 ```
 @ARTICLE{Almeida2025COPS,
